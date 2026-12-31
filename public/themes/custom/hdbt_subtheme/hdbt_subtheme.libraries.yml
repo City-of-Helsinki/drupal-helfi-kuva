@@ -5,3 +5,5 @@ global-styling:
       dist/css/styles.min.css: {}
 #     Uncomment following line to load custom svg icon styles.
 #     dist/css/hdbt-subtheme-icons.css: {}
+  dependencies:
+    - hdbt/global-styling
